@@ -1,5 +1,8 @@
 # AI-Assisted Design & Asset Prep Workflow Tool
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/Open_Source-181717?style=for-the-badge&logo=github&logoColor=white)
+
 Put image files in an input folder, choose the output rules, and prepare the whole batch with one command. The tool saves resized images and a report that identifies files a person should review.
 
 > **What “AI-assisted” means here:** this version does not use a generative AI model or understand written prompts. It applies deterministic image rules locally; it does not make creative decisions or replace designer review.
@@ -212,3 +215,13 @@ Use the prepared images as a first pass and have a person approve the final asse
 ## License
 
 This project is released under the [MIT License](./LICENSE).
+
+👨‍💻 Author
+Vansh Panchal
+
+High-school student exploring programming, technology, economics, and interdisciplinary problem-solving.
+
+Always learning. Always experimenting.
+
+Built as an independent learning project.
+
