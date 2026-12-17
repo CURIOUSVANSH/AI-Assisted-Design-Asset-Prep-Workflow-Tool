@@ -1,0 +1,27 @@
+{
+  "input_dir": "input/sample_assets",
+  "output_dir": "output",
+  "recursive": true,
+  "target": {
+    "width": 512,
+    "height": 512
+  },
+  "output_format": "PNG",
+  "fit": "contain",
+  "cover_center": [0.5, 0.5],
+  "background": [248, 247, 244],
+  "filename_prefix": "prepared_",
+  "detect_exact_duplicates": true,
+  "manual_baseline_seconds": 180,
+  "estimated_fixup_seconds": {
+    "aspect_mismatch": 45,
+    "crop_review": 60,
+    "upscale_review": 30,
+    "text_overlay_review": 20,
+    "text_overflow": 30,
+    "duplicate_content": 10,
+    "icc_profile_invalid": 20,
+    "unreadable_image": 90,
+    "unsupported_format": 90
+  }
+}

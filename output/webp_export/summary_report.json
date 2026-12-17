@@ -1,0 +1,18 @@
+{
+  "total_items": 8,
+  "passed": 1,
+  "needs_tweak": 6,
+  "failed": 1,
+  "pass_rate_percent": 12.5,
+  "automated_seconds": 2.544893,
+  "batch_runtime_seconds_before_report_write": 2.5818203999988327,
+  "manual_baseline_seconds": 1440.0,
+  "estimated_manual_fixup_seconds": 310.0,
+  "estimated_time_saved_seconds": 1127.455107,
+  "most_common_failure_modes": {
+    "aspect_mismatch": 4,
+    "duplicate_content": 1,
+    "unreadable_image": 1,
+    "upscale_review": 1
+  }
+}

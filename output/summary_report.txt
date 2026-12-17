@@ -1,0 +1,12 @@
+Asset workflow summary
+======================
+Total items: 8
+Pass rate: 25.0% (2 pass, 5 needs_tweak, 1 failed)
+Automated runtime: 0.64 seconds
+Batch runtime before report writing: 0.65 seconds
+Estimated manual baseline: 1440.00 seconds
+Estimated remaining manual fix-up: 280.00 seconds
+Estimated time saved: 1159.36 seconds
+Most common failure/review modes: aspect_mismatch (4), duplicate_content (1), unreadable_image (1)
+
+Estimates are configurable planning values, not measured designer timings. Review generated assets before delivery.

@@ -1,0 +1,24 @@
+{
+  "input_dir": "../input/sample_assets",
+  "output_dir": "../output/webp_export",
+  "recursive": true,
+  "target": {
+    "width": 800,
+    "height": 800
+  },
+  "output_format": "WEBP",
+  "fit": "contain",
+  "cover_center": [0.5, 0.5],
+  "background": [248, 247, 244],
+  "filename_prefix": "web_",
+  "detect_exact_duplicates": true,
+  "manual_baseline_seconds": 180,
+  "estimated_fixup_seconds": {
+    "aspect_mismatch": 45,
+    "crop_review": 60,
+    "upscale_review": 30,
+    "duplicate_content": 10,
+    "unreadable_image": 90,
+    "unsupported_format": 90
+  }
+}

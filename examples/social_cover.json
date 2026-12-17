@@ -1,0 +1,23 @@
+{
+  "input_dir": "../input/sample_assets",
+  "output_dir": "../output/social_cover",
+  "recursive": true,
+  "target": {
+    "width": 1080,
+    "height": 1080
+  },
+  "output_format": "JPEG",
+  "fit": "cover",
+  "cover_center": [0.5, 0.5],
+  "background": [255, 255, 255],
+  "filename_prefix": "cover_",
+  "detect_exact_duplicates": true,
+  "manual_baseline_seconds": 180,
+  "estimated_fixup_seconds": {
+    "crop_review": 60,
+    "upscale_review": 30,
+    "duplicate_content": 10,
+    "unreadable_image": 90,
+    "unsupported_format": 90
+  }
+}

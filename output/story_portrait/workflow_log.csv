@@ -1,0 +1,9 @@
+item_id,filename,output_filename,duplicate_of,status,automated_runtime_seconds,estimated_manual_fixup_seconds,failure_or_notes_tag
+0001,badge_bitmap.bmp,story_badge_bitmap.png,,needs_tweak,0.521240,75.00,aspect_mismatch;upscale_review
+0002,intentionally_corrupt.png,,,failed,0.283374,90.00,unreadable_image;detail_unidentifiedimageerror
+0003,landscape_banner.jpg,story_landscape_banner.png,,needs_tweak,0.146848,45.00,aspect_mismatch
+0004,portrait_poster.webp,story_portrait_poster.png,,needs_tweak,0.145940,30.00,upscale_review
+0005,print_sample.tiff,story_print_sample.png,,needs_tweak,0.149728,45.00,aspect_mismatch
+0006,product_square.png,story_product_square.png,,needs_tweak,0.177892,75.00,aspect_mismatch;upscale_review
+0007,product_square_duplicate.png,story_product_square_duplicate.png,0006,needs_tweak,0.158515,85.00,aspect_mismatch;upscale_review;duplicate_content
+0008,transparent_logo.png,story_transparent_logo.png,,needs_tweak,0.108528,75.00,aspect_mismatch;upscale_review

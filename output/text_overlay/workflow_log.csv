@@ -1,0 +1,9 @@
+item_id,filename,output_filename,duplicate_of,status,automated_runtime_seconds,estimated_manual_fixup_seconds,failure_or_notes_tag
+0001,badge_bitmap.bmp,campaign_badge_bitmap.png,,needs_tweak,0.480574,50.00,upscale_review;text_overlay_review
+0002,intentionally_corrupt.png,,,failed,0.248402,90.00,unreadable_image;detail_unidentifiedimageerror
+0003,landscape_banner.jpg,campaign_landscape_banner.png,,needs_tweak,0.128907,65.00,aspect_mismatch;text_overlay_review
+0004,portrait_poster.webp,campaign_portrait_poster.png,,needs_tweak,0.117254,65.00,aspect_mismatch;text_overlay_review
+0005,print_sample.tiff,campaign_print_sample.png,,needs_tweak,0.096509,65.00,aspect_mismatch;text_overlay_review
+0006,product_square.png,campaign_product_square.png,,needs_tweak,0.125948,50.00,upscale_review;text_overlay_review
+0007,product_square_duplicate.png,campaign_product_square_duplicate.png,0006,needs_tweak,0.106531,60.00,upscale_review;text_overlay_review;duplicate_content
+0008,transparent_logo.png,campaign_transparent_logo.png,,needs_tweak,0.103350,95.00,aspect_mismatch;upscale_review;text_overlay_review
